@@ -1,8 +1,8 @@
-version: 1.5.10
+version: 1.5.12
 files:
   - url: iobox-Setup.exe
-    sha512: H7M1T8xQdr/iVt1g3KAR/+gG/z7YttSJ8ysnKpiNphCq4BeN/yH3ET8POnMDNqvDXVMMbed2kaEjtnkj7DO7sA==
-    size: 94586811
+    sha512: wPuVfJ53sDKcLOWjoIkRVWEa27jxCuEcosOSzJ8lB0xyj6iFOO8aesWlEkRHY/0CWYQRjd3CRuvfk5MZB7AhkQ==
+    size: 94604264
 path: iobox-Setup.exe
-sha512: H7M1T8xQdr/iVt1g3KAR/+gG/z7YttSJ8ysnKpiNphCq4BeN/yH3ET8POnMDNqvDXVMMbed2kaEjtnkj7DO7sA==
-releaseDate: '2026-12-12T20:45:26.385Z'
+sha512: wPuVfJ53sDKcLOWjoIkRVWEa27jxCuEcosOSzJ8lB0xyj6iFOO8aesWlEkRHY/0CWYQRjd3CRuvfk5MZB7AhkQ==
+releaseDate: '2026-12-14T03:27:01.572Z'
